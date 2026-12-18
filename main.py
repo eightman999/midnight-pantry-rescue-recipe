@@ -2,15 +2,15 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Midnight Pantry Rescue: Garlic Butter Noodles "
-    "Serves 1. Ingredients: 100g dried noodles, 30g butter, 3 garlic cloves minced, "
-    "1 tbsp soy sauce, 1 tsp sugar, 1/2 tsp chilli flakes, 2 tbsp noodle water, "
-    "spring onion if any. "
-    "Steps: 1) Boil noodles in salted water until just tender; save 2 tbsp water. "
-    "2) Melt butter on low, add garlic 1 minute until golden, not brown. "
-    "3) Add soy, sugar, chilli and noodle water; swirl into a glossy sauce. "
-    "4) Toss noodles through for 1 minute. Eat straight from the pan at midnight, "
-    "standing up, as tradition demands."
+    "Midnight Pantry Rescue Card: Crispy Rice-Cake Soup For 1 hungry person at 1 a.m. "
+    "Ingredients: 150g leftover cooked rice, 500ml water, 1 stock cube, 1 egg, 1 tbsp soy "
+    "sauce, 1 tsp sesame oil, 1 garlic clove grated, 1/2 tsp black pepper, frozen peas "
+    "40g if you have them. "
+    "Steps: 1) Press the rice into a small oiled pan and fry 4 minutes per side until "
+    "both faces are crisp; cut into wedges. 2) Simmer water, stock cube, garlic and soy "
+    "for 3 minutes; add peas for 1 minute. 3) Beat the egg and swirl it in off the heat "
+    "so it ribbons. 4) Bowl the soup, float the crisp rice wedges on top, finish with "
+    "sesame oil and pepper. Crunch first, broth second, sleep third."
 )
 
 
